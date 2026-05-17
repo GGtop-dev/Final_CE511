@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    // ─── Output ───────────────────────────────────────────
+    "target":  "ES2022",
+    "module":  "CommonJS",
+    "outDir":  "./dist",
+    "rootDir": ".",
+
+    // ─── Module resolution ────────────────────────────────
+    "moduleResolution":               "node",
+    "esModuleInterop":                true,
+    "allowSyntheticDefaultImports":   true,
+    "resolveJsonModule":              true,
+
+    // ─── Type checking ────────────────────────────────────
+    "strict":                         true,
+    "noUnusedLocals":                 true,
+    "noUnusedParameters":             true,
+    "noImplicitReturns":              true,
+    "noFallthroughCasesInSwitch":     true,
+    "forceConsistentCasingInFileNames": true,
+
+    // ─── Emit ─────────────────────────────────────────────
+    "sourceMap":     true,
+    "skipLibCheck":  true,
+
+    // ─── Node 20 built-ins ────────────────────────────────
+    "lib": ["ES2022"]
+  },
+  "include": [
+    "server.ts",
+    "Phase1/**/*.ts",
+    "Phase2/**/*.ts",
+    "Phase3/**/*.ts",
+    "Phase4/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
