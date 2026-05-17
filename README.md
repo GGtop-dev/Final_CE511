@@ -112,13 +112,7 @@ cp .env.example .env
 docker-compose up db redis -d
 ```
 
-### 2.4 สร้างตารางฐานข้อมูล
-
-```bash
-npm run migrate
-```
-
-### 2.5 รัน Backend และ Frontend
+### 2.4 รัน Backend และ Frontend
 
 เปิด Terminal 2 หน้าต่างแยกกัน:
 
