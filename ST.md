@@ -8,7 +8,7 @@
 | รายการ | รายละเอียด |
 |---|---|
 | ชื่อระบบ | SME Tax Calculator System |
-| GitHub Repository | https://github.com/ggttyyrr7/Final_CE511 |
+| GitHub Repository | https://github.com/GGtop-dev/Final_CE511 |
 | Backend | Express.js + Node.js 20 + TypeScript |
 | Frontend | React 18 + TypeScript + Vite |
 | Database | PostgreSQL 16 + Redis 7 |
@@ -385,7 +385,7 @@ npm run typecheck
 
 | รายการ | ลิงก์ |
 |---|---|
-| GitHub Repository | https://github.com/ggttyyrr7/Final_CE511 |
+| GitHub Repository | https://github.com/GGtop-dev/Final_CE511 |
 | Docker Desktop Download | https://www.docker.com/products/docker-desktop |
 | Node.js 20 LTS | https://nodejs.org/en/download |
 | PostgreSQL 16 | https://www.postgresql.org/download |
